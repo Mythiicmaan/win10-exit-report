@@ -1,0 +1,225 @@
+{
+    "schemaVersion":  1,
+    "tool":  {
+                 "name":  "Win10ExitReport",
+                 "version":  "1.0.0"
+             },
+    "generated":  "2026-12-14T09:30:00+00:00",
+    "mode":  "Sample",
+    "elevated":  true,
+    "verdict":  {
+                    "code":  "Upgrade",
+                    "light":  "Green",
+                    "title":  "Upgrade to Windows 11",
+                    "summary":  "This PC meets the Windows 11 requirements. The upgrade is free and keeps your files and apps. Fix the items in the next steps first.",
+                    "reasons":  [
+
+                                ],
+                    "nextSteps":  [
+                                      "Restart the PC to finish the updates that are waiting.",
+                                      "Open Settings \u003e Update \u0026 Security \u003e Windows Update and install everything offered.",
+                                      "Back up your personal files (documents, photos, saved passwords) to OneDrive or an external drive.",
+                                      "Save your drive-encryption (BitLocker) recovery key before changing anything: sign in at https://aka.ms/myrecoverykey, or use Control Panel \u003e BitLocker Drive Encryption \u003e Back up your recovery key.",
+                                      "Free up space on drive C: (Settings \u003e System \u003e Storage \u003e Temporary files). Aim for at least 25 GB free.",
+                                      "Turn on Secure Boot in the firmware (BIOS/UEFI) settings.",
+                                      "Upgrade: Settings \u003e Update \u0026 Security \u003e Windows Update \u003e \"Download and install\" Windows 11 (free). If it is not offered, use Microsoft\u0027s Windows 11 Installation Assistant."
+                                  ],
+                    "blockers":  [
+
+                                 ],
+                    "fixable":  [
+                                    "disk",
+                                    "secureboot"
+                                ],
+                    "unknown":  [
+
+                                ],
+                    "esuAvailable":  true,
+                    "esuEnrolled":  false,
+                    "esuEnd":  "2027-10-12",
+                    "daysUntilEsuEnd":  302
+                },
+    "checks":  [
+                   {
+                       "id":  "os",
+                       "name":  "Windows version",
+                       "status":  "Green",
+                       "summary":  "Windows 10 Pro 22H2 (build 19045.6691). This is the final Windows 10 version, as required for Extended Security Updates.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Family":  "Windows 10",
+                                    "Edition":  "Pro",
+                                    "EditionId":  "Professional",
+                                    "EditionCategory":  "Consumer",
+                                    "DisplayVersion":  "22H2",
+                                    "Build":  19045,
+                                    "BuildRevision":  6691,
+                                    "Is22H2":  true,
+                                    "Is64BitOS":  true,
+                                    "IsWorkstation":  true,
+                                    "DomainJoined":  false,
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "cpu",
+                       "name":  "Processor (CPU)",
+                       "status":  "Green",
+                       "summary":  "Intel(R) Core(TM) i5-8500 CPU @ 3.00GHz is on Microsoft\u0027s Windows 11 supported list (list as of February 11, 2026).",
+                       "detail":  "Matched: Intel Core 8th Generation Core i5 Processors",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Name":  "Intel(R) Core(TM) i5-8500 CPU @ 3.00GHz",
+                                    "Manufacturer":  "Intel",
+                                    "Cores":  6,
+                                    "Is64Bit":  true,
+                                    "MaxClockMHz":  3000,
+                                    "ListAsOf":  "2026-02-11",
+                                    "ListIsSample":  false,
+                                    "Match":  "Supported",
+                                    "MatchedSeries":  "Intel Core 8th Generation Core i5 Processors",
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "ram",
+                       "name":  "Memory (RAM)",
+                       "status":  "Green",
+                       "summary":  "16 GB installed. Windows 11 needs at least 4 GB.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "TotalGB":  16,
+                                    "Approximate":  false,
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "disk",
+                       "name":  "System disk",
+                       "status":  "Amber",
+                       "summary":  "22 GB free on C: (476 GB drive). Free up space before upgrading (aim for 25 GB).",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Drive":  "C:",
+                                    "SizeGB":  476,
+                                    "FreeGB":  22,
+                                    "Win11":  "Fixable",
+                                    "LowFreeSpace":  true
+                                }
+                   },
+                   {
+                       "id":  "tpm",
+                       "name":  "TPM security chip",
+                       "status":  "Green",
+                       "summary":  "TPM 2.0 is present and on.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Checked":  true,
+                                    "Present":  true,
+                                    "Version":  "2.0",
+                                    "Enabled":  true,
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "secureboot",
+                       "name":  "Secure Boot",
+                       "status":  "Amber",
+                       "summary":  "The PC starts in UEFI mode but Secure Boot is off. It can usually be turned on in the firmware (BIOS/UEFI) settings.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Checked":  true,
+                                    "State":  "Off",
+                                    "Win11":  "Fixable"
+                                }
+                   },
+                   {
+                       "id":  "esu",
+                       "name":  "Extended Security Updates (ESU)",
+                       "status":  "Amber",
+                       "summary":  "Eligible but not enrolled. Enroll in Settings \u003e Update \u0026 Security \u003e Windows Update to get security updates until October 12, 2027.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "State":  2,
+                                    "StateName":  "Eligible",
+                                    "Result":  1,
+                                    "ResultName":  "SUCCESS",
+                                    "Category":  "Eligible",
+                                    "Enrolled":  false,
+                                    "EndDate":  "2027-10-12",
+                                    "ProgramEnded":  false
+                                }
+                   },
+                   {
+                       "id":  "updates",
+                       "name":  "Windows Update",
+                       "status":  "Amber",
+                       "summary":  "Last update installed September 30, 2026 (75 days ago). Run Windows Update.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "LastInstall":  "2026-09-30",
+                                    "DaysAgo":  75,
+                                    "Source":  "installed updates list"
+                                }
+                   },
+                   {
+                       "id":  "reboot",
+                       "name":  "Pending restart",
+                       "status":  "Amber",
+                       "summary":  "A restart is waiting (Windows Update). Restart before updating or upgrading.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Pending":  true,
+                                    "Sources":  [
+                                                    "Windows Update"
+                                                ]
+                                }
+                   },
+                   {
+                       "id":  "antivirus",
+                       "name":  "Antivirus",
+                       "status":  "Green",
+                       "summary":  "Microsoft Defender real-time protection is on.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "DefenderRealTime":  true,
+                                    "DefenderSignatureAgeDays":  2,
+                                    "OtherAntivirus":  [
+
+                                                       ]
+                                }
+                   },
+                   {
+                       "id":  "bitlocker",
+                       "name":  "Drive encryption (BitLocker)",
+                       "status":  "Green",
+                       "summary":  "Drive C: is encrypted. Make sure you have the recovery key saved before upgrading or replacing this PC.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Drive":  "C:",
+                                    "State":  "On",
+                                    "Method":  "WMI",
+                                    "SaveRecoveryKey":  true
+                                }
+                   }
+               ],
+    "references":  {
+                       "cpuListAsOf":  "2026-02-11",
+                       "cpuListIsSample":  false,
+                       "cpuListFound":  true,
+                       "lifecycleAsOf":  "2026-12-14",
+                       "lifecycleSource":  "data\\lifecycle.json",
+                       "win10EndOfSupport":  "2025-10-14",
+                       "consumerEsuEnd":  "2027-10-12"
+                   }
+}

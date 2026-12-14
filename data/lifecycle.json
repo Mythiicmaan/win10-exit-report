@@ -1,0 +1,11 @@
+{
+  "as_of": "2026-12-14",
+  "win10_end_of_support": "2025-10-14",
+  "consumer_esu_end": "2027-10-12",
+  "commercial_esu_year3_end": "2028-10-10",
+  "notes": "Consumer ESU was extended by one year, from 2026-10-13 to 2027-10-12 (Microsoft ESU support page edit, reported October 2026). Edit these dates if Microsoft changes them again; the script falls back to built-in defaults if this file is missing.",
+  "sources": [
+    "https://learn.microsoft.com/lifecycle/products/windows-10-home-and-pro",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/"
+  ]
+}

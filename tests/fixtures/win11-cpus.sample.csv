@@ -1,0 +1,8 @@
+# Win10ExitReport CPU snapshot
+# as_of: 2000-01-01
+# sample: true
+# source: FAKE SAMPLE DATA for tests - not Microsoft's list.
+Manufacturer,ProductName,Series,Exception
+Intel,Example Core,99th Generation Core i7 Processors,
+AMD,Example Ryzen,9900 Series,
+Qualcomm,Example Snapdragon,Z9Z,

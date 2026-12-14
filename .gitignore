@@ -1,0 +1,31 @@
+# --- Generated output: never commit ---
+reports/
+logs/
+exports/
+*.log
+Win10ExitReport-*.html
+Win10ExitReport-*.json
+testResults.xml
+coverage.xml
+
+# --- Secrets and personal config ---
+.env
+.env.*
+config/
+config.json
+*.local.json
+*.secret
+*.pfx
+*.key
+
+# --- Personal / agent files (see DECISIONS.md D1) ---
+PROMPT.md
+.claude/
+.claude/settings.local.json
+
+# --- Editor / OS noise ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.tmp

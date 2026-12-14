@@ -1,0 +1,7 @@
+# Test fixture in the older per-model format (Manufacturer | Brand | Model) used by 21H2-23H2 lists.
+# as_of: 2021-10-01
+# sample: false
+# source: test fixture
+Manufacturer,Brand,Model
+Intel,Core i7,i7-8700
+AMD,AMD Ryzen 5,3600

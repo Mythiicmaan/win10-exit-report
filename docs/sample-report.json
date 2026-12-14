@@ -1,0 +1,221 @@
+{
+    "schemaVersion":  1,
+    "tool":  {
+                 "name":  "Win10ExitReport",
+                 "version":  "1.0.0"
+             },
+    "generated":  "2026-12-14T09:30:00+00:00",
+    "mode":  "Sample",
+    "elevated":  true,
+    "verdict":  {
+                    "code":  "Esu",
+                    "light":  "Amber",
+                    "title":  "Enroll in Extended Security Updates, then plan to replace by October 12, 2027",
+                    "summary":  "This PC cannot run Windows 11 because its processor is not supported. Extended Security Updates keep Windows 10 safe until October 12, 2027 (302 days from now); replace the PC before then.",
+                    "reasons":  [
+                                    "Windows 11 is not possible because its processor is not supported."
+                                ],
+                    "nextSteps":  [
+                                      "Enroll: Settings \u003e Update \u0026 Security \u003e Windows Update \u003e \"Enroll now\" under Extended Security Updates. You sign in with a Microsoft account; the screen shows the free and paid options.",
+                                      "Before buying anything, double-check with Microsoft\u0027s PC Health Check app; it has the final word on processor support.",
+                                      "Plan and budget for a replacement PC before October 12, 2027. New PCs come with Windows 11.",
+                                      "Back up your personal files (documents, photos, saved passwords) to OneDrive or an external drive."
+                                  ],
+                    "blockers":  [
+                                     "cpu"
+                                 ],
+                    "fixable":  [
+
+                                ],
+                    "unknown":  [
+
+                                ],
+                    "esuAvailable":  true,
+                    "esuEnrolled":  false,
+                    "esuEnd":  "2027-10-12",
+                    "daysUntilEsuEnd":  302
+                },
+    "checks":  [
+                   {
+                       "id":  "os",
+                       "name":  "Windows version",
+                       "status":  "Green",
+                       "summary":  "Windows 10 Home 22H2 (build 19045.6691). This is the final Windows 10 version, as required for Extended Security Updates.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Family":  "Windows 10",
+                                    "Edition":  "Home",
+                                    "EditionId":  "Core",
+                                    "EditionCategory":  "Consumer",
+                                    "DisplayVersion":  "22H2",
+                                    "Build":  19045,
+                                    "BuildRevision":  6691,
+                                    "Is22H2":  true,
+                                    "Is64BitOS":  true,
+                                    "IsWorkstation":  true,
+                                    "DomainJoined":  false,
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "cpu",
+                       "name":  "Processor (CPU)",
+                       "status":  "Red",
+                       "summary":  "Intel(R) Core(TM) i5-7500 CPU @ 3.40GHz is not on Microsoft\u0027s Windows 11 supported list (list as of February 11, 2026).",
+                       "detail":  "Microsoft\u0027s PC Health Check app gives the final answer.",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Name":  "Intel(R) Core(TM) i5-7500 CPU @ 3.40GHz",
+                                    "Manufacturer":  "Intel",
+                                    "Cores":  4,
+                                    "Is64Bit":  true,
+                                    "MaxClockMHz":  3401,
+                                    "ListAsOf":  "2026-02-11",
+                                    "ListIsSample":  false,
+                                    "Match":  "NotListed",
+                                    "MatchedSeries":  null,
+                                    "Win11":  "Fail"
+                                }
+                   },
+                   {
+                       "id":  "ram",
+                       "name":  "Memory (RAM)",
+                       "status":  "Green",
+                       "summary":  "8 GB installed. Windows 11 needs at least 4 GB.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "TotalGB":  8,
+                                    "Approximate":  false,
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "disk",
+                       "name":  "System disk",
+                       "status":  "Green",
+                       "summary":  "41 GB free on C: (238 GB drive).",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Drive":  "C:",
+                                    "SizeGB":  238,
+                                    "FreeGB":  41,
+                                    "Win11":  "Pass",
+                                    "LowFreeSpace":  false
+                                }
+                   },
+                   {
+                       "id":  "tpm",
+                       "name":  "TPM security chip",
+                       "status":  "Green",
+                       "summary":  "TPM 2.0 is present and on.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Checked":  true,
+                                    "Present":  true,
+                                    "Version":  "2.0",
+                                    "Enabled":  true,
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "secureboot",
+                       "name":  "Secure Boot",
+                       "status":  "Green",
+                       "summary":  "The PC starts in UEFI mode and Secure Boot is on.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Checked":  true,
+                                    "State":  "On",
+                                    "Win11":  "Pass"
+                                }
+                   },
+                   {
+                       "id":  "esu",
+                       "name":  "Extended Security Updates (ESU)",
+                       "status":  "Amber",
+                       "summary":  "Eligible but not enrolled. Enroll in Settings \u003e Update \u0026 Security \u003e Windows Update to get security updates until October 12, 2027.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "State":  2,
+                                    "StateName":  "Eligible",
+                                    "Result":  1,
+                                    "ResultName":  "SUCCESS",
+                                    "Category":  "Eligible",
+                                    "Enrolled":  false,
+                                    "EndDate":  "2027-10-12",
+                                    "ProgramEnded":  false
+                                }
+                   },
+                   {
+                       "id":  "updates",
+                       "name":  "Windows Update",
+                       "status":  "Green",
+                       "summary":  "Last update installed November 20, 2026 (24 days ago).",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "LastInstall":  "2026-11-20",
+                                    "DaysAgo":  24,
+                                    "Source":  "installed updates list"
+                                }
+                   },
+                   {
+                       "id":  "reboot",
+                       "name":  "Pending restart",
+                       "status":  "Green",
+                       "summary":  "No restart is waiting.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Pending":  false,
+                                    "Sources":  [
+
+                                                ]
+                                }
+                   },
+                   {
+                       "id":  "antivirus",
+                       "name":  "Antivirus",
+                       "status":  "Green",
+                       "summary":  "Microsoft Defender real-time protection is on.",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "DefenderRealTime":  true,
+                                    "DefenderSignatureAgeDays":  0,
+                                    "OtherAntivirus":  [
+
+                                                       ]
+                                }
+                   },
+                   {
+                       "id":  "bitlocker",
+                       "name":  "Drive encryption (BitLocker)",
+                       "status":  "Grey",
+                       "summary":  "Couldn\u0027t read the encryption status of drive C:. BitLocker is not part of Windows 10 Home (device encryption may still be on).",
+                       "detail":  "",
+                       "needsAdmin":  false,
+                       "data":  {
+                                    "Drive":  "C:",
+                                    "State":  "Unknown",
+                                    "Method":  "WMI",
+                                    "SaveRecoveryKey":  false
+                                }
+                   }
+               ],
+    "references":  {
+                       "cpuListAsOf":  "2026-02-11",
+                       "cpuListIsSample":  false,
+                       "cpuListFound":  true,
+                       "lifecycleAsOf":  "2026-12-14",
+                       "lifecycleSource":  "data\\lifecycle.json",
+                       "win10EndOfSupport":  "2025-10-14",
+                       "consumerEsuEnd":  "2027-10-12"
+                   }
+}

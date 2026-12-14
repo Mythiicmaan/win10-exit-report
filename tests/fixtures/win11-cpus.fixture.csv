@@ -1,0 +1,37 @@
+# Test fixture in the format tools\Update-CpuList.ps1 writes (series-level, like Microsoft's 24H2+ lists).
+# Hand-written subset for matcher tests only. NOT authoritative and deliberately incomplete.
+# as_of: 2026-02-11
+# sample: false
+# source: test fixture
+Manufacturer,ProductName,Series,Exception
+Intel,Intel Core,8th Generation Core i7 Processors,
+Intel,Intel Core,8th Generation Core i5 Processors,
+Intel,Intel Core,8th Generation Core m Processors,
+Intel,Intel Core,11th Generation Core i5 Processors,
+Intel,Intel Core,Core i9 processors (14th Generation),
+Intel,Intel Core,Core i7 processors (14th Generation),
+Intel,Intel Core,Core Processor N300 Series,
+Intel,Intel Core,Core Processors (Series 1),
+Intel,Intel Core Ultra,Core Ultra Processors (Series 1),
+Intel,Intel Core Ultra,Core Ultra Processors (Series 2),
+Intel,Intel Celeron,Celeron G4000 Series,
+Intel,Intel Celeron,Celeron 3000 Series,
+Intel,Intel Pentium,Pentium Gold 4000U Series,
+Intel,Intel Pentium,Pentium 6800 Series,
+Intel,Intel Processor,N100 Series,
+Intel,Intel Xeon,Xeon W-2400 Series,
+Intel,Intel Xeon,Xeon W-10000M Series,
+Intel,Intel Xeon,2nd Generation Xeon Scalable Processors,
+Intel,Intel Atom,Atom X7000 Series,
+AMD,Athlon,7000 U Series,All except U Series
+AMD,Ryzen,100 Series,
+AMD,Ryzen,AI 300 Series,
+AMD,Ryzen,3000 Series,G & GE
+AMD,Ryzen,5000 Series,
+AMD,Ryzen,9000 Series,
+AMD,Ryzen PRO,4000 Series,
+AMD,Ryzen Threadripper PRO,3000 WX-Series,
+AMD,Ryzen,Z1 Series,
+AMD,Ryzen,AI Z2 Extreme,
+Qualcomm,Snapdragon X Elite,X1E,
+Qualcomm,Snapdragon X Plus,X1P,
